@@ -1,0 +1,4 @@
+Hi Everyone
+ We are learning file I/O
+ using python
+ i like programming

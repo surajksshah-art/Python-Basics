@@ -1,0 +1,3 @@
+suraj,pass123,1100.0
+ram,secure456,3200.5
+deepak,pass789,800.75
